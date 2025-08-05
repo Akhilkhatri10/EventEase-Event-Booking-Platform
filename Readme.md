@@ -59,7 +59,6 @@ EventEase is built using the **MERN stack** and provides a seamless user experie
 
 ### 📁 Folder Structure
 
-### 📁 Folder Structure
 client/ # Frontend (React)
 
 server/ # Backend (Express)
